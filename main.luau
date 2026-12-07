@@ -171,7 +171,7 @@ do --// UI Source
                 ["Outline 3"] = Color3.fromRGB(15, 15, 15),
                 ["Outline 4"] = Color3.fromRGB(10, 10, 10),
                 ["Inactive Text"] = Color3.fromRGB(135, 135, 135),
-                ["Accent"] = Color3.fromRGB(126, 192, 255), -- 126, 192, 255
+                ["Accent"] = Color3.fromRGB(157, 153, 186), -- 126, 192, 255
                 ["Hovered Element"] = Color3.fromRGB(35, 35, 35),
             }
         }
